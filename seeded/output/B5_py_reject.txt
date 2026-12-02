@@ -1,0 +1,17 @@
+$ C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider --hypothesis-seed=0 -k rejects
+(exit 1)
+................F......                                                  [100%]
+================================== FAILURES ===================================
+________________________ test_rejects_bad_trips[trip1] ________________________
+
+trip = Trip(rider='AAAAAAAAAAAAAAAAAAAAA', start=0, km10=0)
+
+    @pytest.mark.parametrize("trip", BAD_TRIPS)
+    def test_rejects_bad_trips(trip):
+>       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE ValueError
+
+test_tripline.py:47: Failed
+=========================== short test summary info ===========================
+FAILED test_tripline.py::test_rejects_bad_trips[trip1] - Failed: DID NOT RAIS...
+1 failed, 22 passed, 2 deselected in 0.17s

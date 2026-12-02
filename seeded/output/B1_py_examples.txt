@@ -13,7 +13,7 @@ E         ?         ^
 E         + Kai,07:07,2.5
 E         ?         ^
 
-test_tripline.py:20: AssertionError
+test_tripline.py:21: AssertionError
 =========================== short test summary info ===========================
 FAILED test_tripline.py::test_examples - AssertionError: assert 'Kai,07:07,2....
-1 failed, 1 deselected in 0.16s
+1 failed, 24 deselected in 0.21s

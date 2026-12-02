@@ -1,6 +1,6 @@
 $ node --test --test-name-pattern="round trip" tripline.test.ts
 (exit 0)
-âœ” round trip (9.039ms)
+âœ” round trip (5.4775ms)
 â„¹ tests 1
 â„¹ suites 0
 â„¹ pass 1
@@ -8,4 +8,4 @@ $ node --test --test-name-pattern="round trip" tripline.test.ts
 â„¹ cancelled 0
 â„¹ skipped 0
 â„¹ todo 0
-â„¹ duration_ms 190.8745
+â„¹ duration_ms 117.5971

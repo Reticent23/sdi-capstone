@@ -4,7 +4,7 @@
 
 Puts one bug at a time into a COPY of each tripline file (originals are never touched),
 runs the checks against it, and saves every raw output to seeded/output/.
-Checks per language: type check, hand-checked examples, round-trip property.
+Checks per language: type check, hand-checked examples, round-trip property, reject tests.
 """
 
 import re
@@ -78,6 +78,7 @@ def main():
         row["py_type"] = verdict(run([MYPY, "-m", "mypy", "--strict", "tripline.py"], d, OUT / f"{bid}_py_mypy.txt"))
         row["py_examples"] = verdict(run([PY, *base, "-k", "examples"], d, OUT / f"{bid}_py_examples.txt"))
         row["py_property"] = verdict(run([PY, *base, "-k", "round_trip"], d, OUT / f"{bid}_py_property.txt"))
+        row["py_reject"] = verdict(run([PY, *base, "-k", "rejects"], d, OUT / f"{bid}_py_reject.txt"))
 
         d = TS_DIR / "_mut" / bid
         d.mkdir(parents=True, exist_ok=True)
@@ -87,12 +88,13 @@ def main():
         row["ts_type"] = verdict(run("npx tsc -p tsconfig.json", d, OUT / f"{bid}_ts_tsc.txt"))
         row["ts_examples"] = verdict(run("node --test --test-name-pattern=examples tripline.test.ts", d, OUT / f"{bid}_ts_examples.txt"))
         row["ts_property"] = verdict(run('node --test --test-name-pattern="round trip" tripline.test.ts', d, OUT / f"{bid}_ts_property.txt"))
+        row["ts_reject"] = verdict(run('node --test --test-name-pattern=rejects tripline.test.ts', d, OUT / f"{bid}_ts_reject.txt"))
         rows.append(row)
 
     shutil.rmtree(PY_DIR / "_mut")
     shutil.rmtree(TS_DIR / "_mut")
 
-    cols = ["py_type", "py_examples", "py_property", "ts_type", "ts_examples", "ts_property"]
+    cols = ["py_type", "py_examples", "py_property", "py_reject", "ts_type", "ts_examples", "ts_property", "ts_reject"]
     lines = ["id    " + "  ".join(f"{c:<11}" for c in cols) + "  bug"]
     for r in rows:
         lines.append(f"{r['id']:<5} " + "  ".join(f"{r[c]:<11}" for c in cols) + f"  {r['what']}")

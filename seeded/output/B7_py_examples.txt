@@ -20,7 +20,7 @@ C:\Users\user\AppData\Local\Programs\Python\Python311\Lib\importlib\__init__.py:
     ???
 ..\..\.venv\Lib\site-packages\_pytest\assertion\rewrite.py:185: in exec_module
     exec(co, module.__dict__)
-test_tripline.py:7: in <module>
+test_tripline.py:8: in <module>
     from tripline import Trip, decode, encode
 E     File "C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\_mut\B7\tripline.py", line 25
 E       return f"{rider},{start // 60:02d}:{start % 60:02d},{km10 // 10}.{km10 % "10"}"
@@ -29,4 +29,4 @@ E   SyntaxError: f-string: expecting '}'
 =========================== short test summary info ===========================
 ERROR test_tripline.py
 !!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-1 error in 0.24s
+1 error in 0.18s
