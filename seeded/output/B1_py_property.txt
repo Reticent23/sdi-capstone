@@ -1,0 +1,54 @@
+$ C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider --hypothesis-seed=0 -k round_trip
+(exit 1)
+F                                                                        [100%]
+================================== FAILURES ===================================
+_______________________________ test_round_trip _______________________________
+  + Exception Group Traceback (most recent call last):
+  |   File "C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\_mut\B1\test_tripline.py", line 14, in test_round_trip
+  |     def test_round_trip(trip):
+  |                    ^^^
+  | ExceptionGroup: Hypothesis found 2 distinct failures. (2 sub-exceptions)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\_mut\B1\test_tripline.py", line 15, in test_round_trip
+    |     assert decode(encode(trip)) == trip
+    |            ^^^^^^^^^^^^^^^^^^^^
+    |   File "C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\_mut\B1\tripline.py", line 36, in decode
+    |     raise ValueError(f"bad line: {line!r}")
+    | ValueError: bad line: '0,01:01,0.0'
+    | Failing test case: test_round_trip(
+    |     # The test always failed when commented parts were varied together.
+    |     trip=Trip(
+    |         '0',  # or any other generated value
+    |         60,
+    |         0,  # or any other generated value
+    |     ),
+    | )
+    | Explanation:
+    |     These lines were always and only run by failing test cases:
+    |         C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\_mut\B1\tripline.py:36
+    +---------------- 2 ----------------
+    | Traceback (most recent call last):
+    |   File "C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\_mut\B1\test_tripline.py", line 15, in test_round_trip
+    |     assert decode(encode(trip)) == trip
+    | AssertionError: assert Trip(rider='0...art=0, km10=0) == Trip(rider='0...rt=59, km10=0)
+    |   
+    |   Omitting 2 identical items, use -vv to show
+    |   Differing attributes:
+    |   ['start']
+    |   
+    |   Drill down into differing attribute start:
+    |     start: 0 != 59
+    |   Use -v to get more diff
+    | Failing test case: test_round_trip(
+    |     # The test always failed when commented parts were varied together.
+    |     trip=Trip(
+    |         '0',  # or any other generated value
+    |         59,
+    |         0,  # or any other generated value
+    |     ),
+    | )
+    +------------------------------------
+=========================== short test summary info ===========================
+FAILED test_tripline.py::test_round_trip - ExceptionGroup: Hypothesis found 2...
+1 failed, 1 deselected in 1.69s

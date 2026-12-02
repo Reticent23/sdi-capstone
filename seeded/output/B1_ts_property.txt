@@ -1,0 +1,59 @@
+$ node --test --test-name-pattern="round trip" tripline.test.ts
+(exit 1)
+âœ– round trip (7.1594ms)
+â„¹ tests 1
+â„¹ suites 0
+â„¹ pass 0
+â„¹ fail 1
+â„¹ cancelled 0
+â„¹ skipped 0
+â„¹ todo 0
+â„¹ duration_ms 143.1937
+
+âœ– failing tests:
+
+test at tripline.test.ts:11:1
+âœ– round trip (7.1594ms)
+  Error: Property failed after 1 tests
+  { seed: 2076585698, path: "0:0:0:1:0:0:0:1:4:4", endOnFailure: true }
+  Counterexample: [{"rider":"a","start":59,"km10":0}]
+  Shrunk 9 time(s)
+  
+  Hint: Enable verbose mode in order to have the list of all failing values encountered during the run
+      at buildError (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2497:16)
+      at throwIfFailed (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2504:8)
+      at reportRunDetails (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2520:14)
+      at Module.assert (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2711:53)
+      at TestContext.<anonymous> (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/_mut/B1/tripline.test.ts:12:6)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.start (node:internal/test_runner/test:1003:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    [cause]: AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      {
+        km10: 0,
+        rider: 'a',
+    +   start: 0
+    -   start: 59
+      }
+    
+        at file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/_mut/B1/tripline.test.ts:14:12
+        at Property.predicate (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:1379:99)
+        at Property.run (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:1348:24)
+        at propertyExecution (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2589:23)
+        at run (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2685:91)
+        at runIt (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2582:15)
+        at check (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2701:14)
+        at Module.assert (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2706:14)
+        at TestContext.<anonymous> (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/_mut/B1/tripline.test.ts:12:6)
+        at Test.runInAsyncScope (node:async_hooks:214:14) {
+      generatedMessage: true,
+      code: 'ERR_ASSERTION',
+      actual: { rider: 'a', start: 0, km10: 0 },
+      expected: { rider: 'a', start: 59, km10: 0 },
+      operator: 'deepStrictEqual',
+      diff: 'simple'
+    }
+  }

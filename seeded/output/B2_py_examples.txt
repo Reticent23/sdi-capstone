@@ -1,0 +1,18 @@
+$ C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider --hypothesis-seed=0 -k examples
+(exit 1)
+F                                                                        [100%]
+================================== FAILURES ===================================
+________________________________ test_examples ________________________________
+
+    def test_examples():
+>       assert encode(Trip("Kai", 420, 25)) == "Kai,07:00,2.5"
+E       AssertionError: assert 'Kai,7:00,2.5' == 'Kai,07:00,2.5'
+E         
+E         - Kai,07:00,2.5
+E         ?     -
+E         + Kai,7:00,2.5
+
+test_tripline.py:20: AssertionError
+=========================== short test summary info ===========================
+FAILED test_tripline.py::test_examples - AssertionError: assert 'Kai,7:00,2.5...
+1 failed, 1 deselected in 0.22s

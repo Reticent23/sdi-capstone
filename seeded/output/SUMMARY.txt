@@ -1,0 +1,9 @@
+id    py_type      py_examples  py_property  ts_type      ts_examples  ts_property  bug
+clean passed       passed       passed       passed       passed       passed       no bug (control)
+B1    passed       caught       caught       passed       caught       caught       minutes off by one (% 60 -> % 59)
+B2    passed       caught       caught       passed       caught       caught       hours lose the leading zero
+B3    passed       passed       passed       passed       passed       passed       km written through a float (x/10 with one decimal)
+B4    passed       caught       caught       passed       caught       passed       last minute of the day rejected (1439 -> 1438)
+B5    passed       passed       passed       passed       passed       passed       encode accepts a 21-char rider
+B6    passed       passed       passed       passed       passed       passed       decode no longer re-encodes to reject 24:00 and friends
+B7    caught       caught       caught       caught       passed       passed       type slip: number mixed with a string

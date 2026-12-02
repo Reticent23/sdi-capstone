@@ -1,0 +1,29 @@
+$ C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider --hypothesis-seed=0 -k examples
+(exit 1)
+F                                                                        [100%]
+================================== FAILURES ===================================
+________________________________ test_examples ________________________________
+
+    def test_examples():
+        assert encode(Trip("Kai", 420, 25)) == "Kai,07:00,2.5"
+        assert encode(Trip("A", 0, 0)) == "A,00:00,0.0"
+>       assert encode(Trip("Z9", 1439, 1000)) == "Z9,23:59,100.0"
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_tripline.py:22: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+trip = Trip(rider='Z9', start=1439, km10=1000)
+
+    def encode(trip: Trip) -> str:
+        rider, start, km10 = trip
+        if not isinstance(rider, str) or not RIDER.fullmatch(rider):
+            raise ValueError(f"bad rider: {rider!r}")
+        if type(start) is not int or not 0 <= start <= 1438:
+>           raise ValueError(f"bad start: {start!r}")
+E           ValueError: bad start: 1439
+
+tripline.py:22: ValueError
+=========================== short test summary info ===========================
+FAILED test_tripline.py::test_examples - ValueError: bad start: 1439
+1 failed, 1 deselected in 0.24s
