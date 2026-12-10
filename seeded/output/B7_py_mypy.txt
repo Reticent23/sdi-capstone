@@ -1,4 +1,4 @@
-$ C:\Users\user\Projects1\OUPI_Work\Programming_Languages\reading\.venv\Scripts\python.exe -m mypy --strict tripline.py
+$ C:\Users\aaron\Projects1\OUPI_Work\Programming_Languages\reading\.venv\Scripts\python.exe -m mypy --strict tripline.py
 (exit 1)
 tripline.py:25: error: Unsupported operand types for % ("int" and "str")  [operator]
 Found 1 error in 1 file (checked 1 source file)

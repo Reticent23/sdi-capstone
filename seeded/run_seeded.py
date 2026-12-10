@@ -38,7 +38,7 @@ BUGS = [
      ('    if encode(trip) != line:\n        raise ValueError(f"bad line: {line!r}")\n', ""),
      ("  if (encode(trip) !== line) throw new Error(`bad line: ${line}`);\n", "")),
     ("B7", "type slip: number mixed with a string",
-     ("{km10 % 10}", '{km10 % "10"}'), ("${km10 % 10}", '${km10 % "10"}')),
+     ("{km10 % 10}", "{km10 % '10'}"), ("${km10 % 10}", '${km10 % "10"}')),
 ]
 
 
@@ -59,7 +59,21 @@ def verdict(code):
     return "caught" if code else "passed"
 
 
+def clear_copies():
+    # removes the bug copies, also ones left behind by a run that got stopped
+    shutil.rmtree(PY_DIR / "_mut", ignore_errors=True)
+    shutil.rmtree(TS_DIR / "_mut", ignore_errors=True)
+
+
 def main():
+    clear_copies()
+    try:
+        run_all()
+    finally:
+        clear_copies()
+
+
+def run_all():
     OUT.mkdir(parents=True, exist_ok=True)
     rows = []
     py_src = (PY_DIR / "tripline.py").read_text(encoding="utf-8")
@@ -90,9 +104,6 @@ def main():
         row["ts_property"] = verdict(run('node --test --test-name-pattern="round trip" tripline.test.ts', d, OUT / f"{bid}_ts_property.txt"))
         row["ts_reject"] = verdict(run('node --test --test-name-pattern=rejects tripline.test.ts', d, OUT / f"{bid}_ts_reject.txt"))
         rows.append(row)
-
-    shutil.rmtree(PY_DIR / "_mut")
-    shutil.rmtree(TS_DIR / "_mut")
 
     cols = ["py_type", "py_examples", "py_property", "py_reject", "ts_type", "ts_examples", "ts_property", "ts_reject"]
     lines = ["id    " + "  ".join(f"{c:<11}" for c in cols) + "  bug"]

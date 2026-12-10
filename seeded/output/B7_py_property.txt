@@ -1,32 +1,38 @@
-$ C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider --hypothesis-seed=0 -k round_trip
-(exit 2)
+$ C:\Users\aaron\Projects1\OUPI_Work\Programming_Languages\capstone\python\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider --hypothesis-seed=0 -k round_trip
+(exit 1)
+F                                                                        [100%]
+================================== FAILURES ===================================
+_______________________________ test_round_trip _______________________________
 
-=================================== ERRORS ====================================
-______________________ ERROR collecting test_tripline.py ______________________
-..\..\.venv\Lib\site-packages\_pytest\python.py:528: in importtestmodule
-    mod = import_path(
-..\..\.venv\Lib\site-packages\_pytest\pathlib.py:640: in import_path
-    importlib.import_module(module_name)
-C:\Users\user\AppData\Local\Programs\Python\Python311\Lib\importlib\__init__.py:126: in import_module
-    return _bootstrap._gcd_import(name[level:], package, level)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-<frozen importlib._bootstrap>:1204: in _gcd_import
-    ???
-<frozen importlib._bootstrap>:1176: in _find_and_load
-    ???
-<frozen importlib._bootstrap>:1147: in _find_and_load_unlocked
-    ???
-<frozen importlib._bootstrap>:690: in _load_unlocked
-    ???
-..\..\.venv\Lib\site-packages\_pytest\assertion\rewrite.py:185: in exec_module
-    exec(co, module.__dict__)
-test_tripline.py:8: in <module>
-    from tripline import Trip, decode, encode
-E     File "C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\_mut\B7\tripline.py", line 25
-E       return f"{rider},{start // 60:02d}:{start % 60:02d},{km10 // 10}.{km10 % "10"}"
-E                                                                                 ^^
-E   SyntaxError: f-string: expecting '}'
+    @given(trips)
+>   def test_round_trip(trip):
+                   ^^^
+
+test_tripline.py:15: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+test_tripline.py:16: in test_round_trip
+    assert decode(encode(trip)) == trip
+                  ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+trip = Trip(rider='0', start=0, km10=0)
+
+    def encode(trip: Trip) -> str:
+        rider, start, km10 = trip
+        if not isinstance(rider, str) or not RIDER.fullmatch(rider):
+            raise ValueError(f"bad rider: {rider!r}")
+        if type(start) is not int or not 0 <= start <= 1439:
+            raise ValueError(f"bad start: {start!r}")
+        if type(km10) is not int or not 0 <= km10 <= 1000:
+            raise ValueError(f"bad km10: {km10!r}")
+>       return f"{rider},{start // 60:02d}:{start % 60:02d},{km10 // 10}.{km10 % '10'}"
+                                                                          ^^^^^^^^^^^
+E       TypeError: unsupported operand type(s) for %: 'int' and 'str'
+E       Failing test case: test_round_trip(
+E           trip=Trip('0', 0, 0),  # or any other generated value
+E       )
+
+tripline.py:25: TypeError
 =========================== short test summary info ===========================
-ERROR test_tripline.py
-!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-1 error in 0.17s
+FAILED test_tripline.py::test_round_trip - TypeError: unsupported operand typ...
+1 failed, 24 deselected in 0.65s

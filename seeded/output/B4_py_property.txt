@@ -1,4 +1,4 @@
-$ C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider --hypothesis-seed=0 -k round_trip
+$ C:\Users\aaron\Projects1\OUPI_Work\Programming_Languages\capstone\python\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider --hypothesis-seed=0 -k round_trip
 (exit 1)
 F                                                                        [100%]
 ================================== FAILURES ===================================
@@ -34,9 +34,9 @@ E               ),
 E           )
 E           Explanation:
 E               These lines were always and only run by failing test cases:
-E                   C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\_mut\B4\tripline.py:22
+E                   C:\Users\aaron\Projects1\OUPI_Work\Programming_Languages\capstone\python\_mut\B4\tripline.py:22
 
 tripline.py:22: ValueError
 =========================== short test summary info ===========================
 FAILED test_tripline.py::test_round_trip - ValueError: bad start: 1439
-1 failed, 24 deselected in 0.70s
+1 failed, 24 deselected in 1.10s

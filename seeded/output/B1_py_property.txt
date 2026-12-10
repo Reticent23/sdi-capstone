@@ -1,19 +1,19 @@
-$ C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider --hypothesis-seed=0 -k round_trip
+$ C:\Users\aaron\Projects1\OUPI_Work\Programming_Languages\capstone\python\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider --hypothesis-seed=0 -k round_trip
 (exit 1)
 F                                                                        [100%]
 ================================== FAILURES ===================================
 _______________________________ test_round_trip _______________________________
   + Exception Group Traceback (most recent call last):
-  |   File "C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\_mut\B1\test_tripline.py", line 15, in test_round_trip
+  |   File "C:\Users\aaron\Projects1\OUPI_Work\Programming_Languages\capstone\python\_mut\B1\test_tripline.py", line 15, in test_round_trip
   |     def test_round_trip(trip):
   |                    ^^^
   | ExceptionGroup: Hypothesis found 2 distinct failures. (2 sub-exceptions)
   +-+---------------- 1 ----------------
     | Traceback (most recent call last):
-    |   File "C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\_mut\B1\test_tripline.py", line 16, in test_round_trip
+    |   File "C:\Users\aaron\Projects1\OUPI_Work\Programming_Languages\capstone\python\_mut\B1\test_tripline.py", line 16, in test_round_trip
     |     assert decode(encode(trip)) == trip
     |            ^^^^^^^^^^^^^^^^^^^^
-    |   File "C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\_mut\B1\tripline.py", line 36, in decode
+    |   File "C:\Users\aaron\Projects1\OUPI_Work\Programming_Languages\capstone\python\_mut\B1\tripline.py", line 36, in decode
     |     raise ValueError(f"bad line: {line!r}")
     | ValueError: bad line: '0,01:01,0.0'
     | Failing test case: test_round_trip(
@@ -26,10 +26,10 @@ _______________________________ test_round_trip _______________________________
     | )
     | Explanation:
     |     These lines were always and only run by failing test cases:
-    |         C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\_mut\B1\tripline.py:36
+    |         C:\Users\aaron\Projects1\OUPI_Work\Programming_Languages\capstone\python\_mut\B1\tripline.py:36
     +---------------- 2 ----------------
     | Traceback (most recent call last):
-    |   File "C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\_mut\B1\test_tripline.py", line 16, in test_round_trip
+    |   File "C:\Users\aaron\Projects1\OUPI_Work\Programming_Languages\capstone\python\_mut\B1\test_tripline.py", line 16, in test_round_trip
     |     assert decode(encode(trip)) == trip
     | AssertionError: assert Trip(rider='0...art=0, km10=0) == Trip(rider='0...rt=59, km10=0)
     |   
@@ -51,4 +51,4 @@ _______________________________ test_round_trip _______________________________
     +------------------------------------
 =========================== short test summary info ===========================
 FAILED test_tripline.py::test_round_trip - ExceptionGroup: Hypothesis found 2...
-1 failed, 24 deselected in 1.48s
+1 failed, 24 deselected in 1.90s

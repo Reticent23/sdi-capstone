@@ -1,4 +1,4 @@
-$ C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider --hypothesis-seed=0 -k examples
+$ C:\Users\aaron\Projects1\OUPI_Work\Programming_Languages\capstone\python\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider --hypothesis-seed=0 -k examples
 (exit 1)
 F                                                                        [100%]
 ================================== FAILURES ===================================
@@ -26,4 +26,4 @@ E           ValueError: bad start: 1439
 tripline.py:22: ValueError
 =========================== short test summary info ===========================
 FAILED test_tripline.py::test_examples - ValueError: bad start: 1439
-1 failed, 24 deselected in 0.23s
+1 failed, 24 deselected in 0.24s

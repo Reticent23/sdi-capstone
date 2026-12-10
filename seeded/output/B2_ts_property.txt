@@ -1,6 +1,6 @@
 $ node --test --test-name-pattern="round trip" tripline.test.ts
 (exit 1)
-âœ– round trip (4.3437ms)
+âœ– round trip (3.9377ms)
 â„¹ tests 1
 â„¹ suites 0
 â„¹ pass 0
@@ -8,36 +8,36 @@ $ node --test --test-name-pattern="round trip" tripline.test.ts
 â„¹ cancelled 0
 â„¹ skipped 0
 â„¹ todo 0
-â„¹ duration_ms 217.9134
+â„¹ duration_ms 225.512
 
 âœ– failing tests:
 
 test at tripline.test.ts:11:1
-âœ– round trip (4.3437ms)
-  Error: Property failed after 1 tests
-  { seed: -814114832, path: "0:0:0:0:0", endOnFailure: true }
-  Counterexample: [{"rider":"A","start":0,"km10":0}]
+âœ– round trip (3.9377ms)
+  Error: Property failed after 4 tests
+  { seed: -1116583342, path: "3:0:0:0:0", endOnFailure: true }
+  Counterexample: [{"rider":"0","start":0,"km10":0}]
   Shrunk 4 time(s)
   
   Hint: Enable verbose mode in order to have the list of all failing values encountered during the run
-      at buildError (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2497:16)
-      at throwIfFailed (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2504:8)
-      at reportRunDetails (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2520:14)
-      at Module.assert (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2711:53)
-      at TestContext.<anonymous> (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/_mut/B2/tripline.test.ts:12:6)
+      at buildError (file:///C:/Users/aaron/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2497:16)
+      at throwIfFailed (file:///C:/Users/aaron/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2504:8)
+      at reportRunDetails (file:///C:/Users/aaron/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2520:14)
+      at Module.assert (file:///C:/Users/aaron/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2711:53)
+      at TestContext.<anonymous> (file:///C:/Users/aaron/Projects1/OUPI_Work/Programming_Languages/capstone/ts/_mut/B2/tripline.test.ts:12:6)
       at Test.runInAsyncScope (node:async_hooks:214:14)
       at Test.run (node:internal/test_runner/test:1106:25)
       at Test.start (node:internal/test_runner/test:1003:17)
       at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
-    [cause]: Error: bad line: A,0:00,0.0
-        at decode (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/_mut/B2/tripline.ts:28:17)
-        at file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/_mut/B2/tripline.test.ts:14:22
-        at Property.predicate (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:1379:99)
-        at Property.run (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:1348:24)
-        at propertyExecution (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2589:23)
-        at run (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2685:91)
-        at runIt (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2582:15)
-        at check (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2701:14)
-        at Module.assert (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2706:14)
-        at TestContext.<anonymous> (file:///C:/Users/user/Projects1/OUPI_Work/Programming_Languages/capstone/ts/_mut/B2/tripline.test.ts:12:6)
+    [cause]: Error: bad line: 0,0:00,0.0
+        at decode (file:///C:/Users/aaron/Projects1/OUPI_Work/Programming_Languages/capstone/ts/_mut/B2/tripline.ts:28:17)
+        at file:///C:/Users/aaron/Projects1/OUPI_Work/Programming_Languages/capstone/ts/_mut/B2/tripline.test.ts:14:22
+        at Property.predicate (file:///C:/Users/aaron/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:1379:99)
+        at Property.run (file:///C:/Users/aaron/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:1348:24)
+        at propertyExecution (file:///C:/Users/aaron/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2589:23)
+        at run (file:///C:/Users/aaron/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2685:91)
+        at runIt (file:///C:/Users/aaron/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2582:15)
+        at check (file:///C:/Users/aaron/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2701:14)
+        at Module.assert (file:///C:/Users/aaron/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2706:14)
+        at TestContext.<anonymous> (file:///C:/Users/aaron/Projects1/OUPI_Work/Programming_Languages/capstone/ts/_mut/B2/tripline.test.ts:12:6)
   }

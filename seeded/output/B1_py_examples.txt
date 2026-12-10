@@ -1,4 +1,4 @@
-$ C:\Users\user\Projects1\OUPI_Work\Programming_Languages\capstone\python\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider --hypothesis-seed=0 -k examples
+$ C:\Users\aaron\Projects1\OUPI_Work\Programming_Languages\capstone\python\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider --hypothesis-seed=0 -k examples
 (exit 1)
 F                                                                        [100%]
 ================================== FAILURES ===================================
@@ -16,4 +16,4 @@ E         ?         ^
 test_tripline.py:21: AssertionError
 =========================== short test summary info ===========================
 FAILED test_tripline.py::test_examples - AssertionError: assert 'Kai,07:07,2....
-1 failed, 24 deselected in 0.21s
+1 failed, 24 deselected in 0.20s

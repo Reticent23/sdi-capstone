@@ -1,7 +1,7 @@
 $ node --test --test-name-pattern=rejects tripline.test.ts
 (exit 0)
-âœ” rejects bad lines (1.1242ms)
-âœ” rejects bad trips (0.1575ms)
+âœ” rejects bad lines (0.9858ms)
+âœ” rejects bad trips (0.1678ms)
 â„¹ tests 2
 â„¹ suites 0
 â„¹ pass 2
@@ -9,4 +9,4 @@ $ node --test --test-name-pattern=rejects tripline.test.ts
 â„¹ cancelled 0
 â„¹ skipped 0
 â„¹ todo 0
-â„¹ duration_ms 154.7454
+â„¹ duration_ms 248.4971
