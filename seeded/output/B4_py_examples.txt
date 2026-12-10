@@ -26,4 +26,4 @@ E           ValueError: bad start: 1439
 tripline.py:22: ValueError
 =========================== short test summary info ===========================
 FAILED test_tripline.py::test_examples - ValueError: bad start: 1439
-1 failed, 24 deselected in 0.24s
+1 failed, 26 deselected in 0.25s

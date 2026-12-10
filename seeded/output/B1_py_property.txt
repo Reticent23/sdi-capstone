@@ -51,4 +51,4 @@ _______________________________ test_round_trip _______________________________
     +------------------------------------
 =========================== short test summary info ===========================
 FAILED test_tripline.py::test_round_trip - ExceptionGroup: Hypothesis found 2...
-1 failed, 24 deselected in 1.90s
+1 failed, 26 deselected in 2.24s

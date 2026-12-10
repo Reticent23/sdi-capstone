@@ -28,4 +28,4 @@ E       TypeError: unsupported operand type(s) for %: 'int' and 'str'
 tripline.py:25: TypeError
 =========================== short test summary info ===========================
 FAILED test_tripline.py::test_examples - TypeError: unsupported operand type(...
-1 failed, 24 deselected in 0.28s
+1 failed, 26 deselected in 0.36s

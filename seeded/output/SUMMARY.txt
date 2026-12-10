@@ -3,7 +3,7 @@ clean passed       passed       passed       passed       passed       passed   
 B1    passed       caught       caught       passed       passed       caught       caught       passed       minutes off by one (% 60 -> % 59)
 B2    passed       caught       caught       passed       passed       caught       caught       passed       hours lose the leading zero
 B3    passed       passed       passed       passed       passed       passed       passed       passed       km written through a float (x/10 with one decimal)
-B4    passed       caught       caught       passed       passed       caught       passed       passed       last minute of the day rejected (1439 -> 1438)
+B4    passed       caught       caught       passed       passed       caught       caught       passed       last minute of the day rejected (1439 -> 1438)
 B5    passed       passed       passed       caught       passed       passed       passed       caught       encode accepts a 21-char rider
 B6    passed       passed       passed       caught       passed       passed       passed       caught       decode no longer re-encodes to reject 24:00 and friends
 B7    caught       caught       caught       caught       caught       passed       passed       passed       type slip: number mixed with a string

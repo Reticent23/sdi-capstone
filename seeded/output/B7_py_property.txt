@@ -35,4 +35,4 @@ E       )
 tripline.py:25: TypeError
 =========================== short test summary info ===========================
 FAILED test_tripline.py::test_round_trip - TypeError: unsupported operand typ...
-1 failed, 24 deselected in 0.65s
+1 failed, 26 deselected in 0.69s

@@ -15,7 +15,7 @@ function wholeIn(n: number, lo: number, hi: number): boolean {
 
 export function encode(trip: Trip): string {
   const { rider, start, km10 } = trip;
-  if (!RIDER.test(rider)) throw new Error(`bad rider: ${rider}`);
+  if (typeof rider !== "string" || !RIDER.test(rider)) throw new Error(`bad rider: ${rider}`);
   if (!wholeIn(start, 0, 1439)) throw new Error(`bad start: ${start}`);
   if (!wholeIn(km10, 0, 1000)) throw new Error(`bad km10: ${km10}`);
   const hh = String(Math.floor(start / 60)).padStart(2, "0");

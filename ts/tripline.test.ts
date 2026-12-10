@@ -35,6 +35,7 @@ const badTrips: any[] = [
   { rider: "a b", start: 0, km10: 0 }, { rider: "Kai", start: -1, km10: 0 },
   { rider: "Kai", start: 1440, km10: 0 }, { rider: "Kai", start: 0, km10: -1 },
   { rider: "Kai", start: 0, km10: 1001 }, { rider: "Kai", start: 1.5, km10: 0 },
+  { rider: null, start: 0, km10: 0 }, { rider: 123, start: 0, km10: 0 },
 ];
 
 test("rejects bad lines", () => {

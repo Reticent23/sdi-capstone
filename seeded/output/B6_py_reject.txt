@@ -1,6 +1,6 @@
 $ C:\Users\aaron\Projects1\OUPI_Work\Programming_Languages\capstone\python\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider --hypothesis-seed=0 -k rejects
 (exit 1)
-FF..FF........F........                                                  [100%]
+FF..FF........F..........                                                [100%]
 ================================== FAILURES ===================================
 ____________________ test_rejects_bad_lines[Kai,24:00,2.5] ____________________
 
@@ -44,7 +44,7 @@ E       Failed: DID NOT RAISE ValueError
 test_tripline.py:41: Failed
 _______________ test_rejects_bad_lines[Kai,\u0660\u0667:00,2.5] _______________
 
-line = 'Kai,Ù Ù§:00,2.5'
+line = 'Kai,\u0660\u0667:00,2.5'
 
     @pytest.mark.parametrize("line", BAD_LINES)
     def test_rejects_bad_lines(line):
@@ -58,4 +58,4 @@ FAILED test_tripline.py::test_rejects_bad_lines[Kai,07:60,2.5] - Failed: DID ...
 FAILED test_tripline.py::test_rejects_bad_lines[Kai,07:00,02.5] - Failed: DID...
 FAILED test_tripline.py::test_rejects_bad_lines[Kai,07:00,100.1] - Failed: DI...
 FAILED test_tripline.py::test_rejects_bad_lines[Kai,\u0660\u0667:00,2.5] - Fa...
-5 failed, 18 passed, 2 deselected in 0.30s
+5 failed, 20 passed, 2 deselected in 0.34s

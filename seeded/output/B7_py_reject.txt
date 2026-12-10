@@ -1,6 +1,6 @@
 $ C:\Users\aaron\Projects1\OUPI_Work\Programming_Languages\capstone\python\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider --hypothesis-seed=0 -k rejects
 (exit 1)
-.F..F.........F........                                                  [100%]
+.F..F.........F..........                                                [100%]
 ================================== FAILURES ===================================
 ____________________ test_rejects_bad_lines[Kai,07:60,2.5] ____________________
 
@@ -66,7 +66,7 @@ E       TypeError: unsupported operand type(s) for %: 'int' and 'str'
 tripline.py:25: TypeError
 _______________ test_rejects_bad_lines[Kai,\u0660\u0667:00,2.5] _______________
 
-line = 'Kai,Ù Ù§:00,2.5'
+line = 'Kai,\u0660\u0667:00,2.5'
 
     @pytest.mark.parametrize("line", BAD_LINES)
     def test_rejects_bad_lines(line):
@@ -99,4 +99,4 @@ tripline.py:25: TypeError
 FAILED test_tripline.py::test_rejects_bad_lines[Kai,07:60,2.5] - TypeError: u...
 FAILED test_tripline.py::test_rejects_bad_lines[Kai,07:00,02.5] - TypeError: ...
 FAILED test_tripline.py::test_rejects_bad_lines[Kai,\u0660\u0667:00,2.5] - Ty...
-3 failed, 20 passed, 2 deselected in 0.32s
+3 failed, 22 passed, 2 deselected in 0.26s

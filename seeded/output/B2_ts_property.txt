@@ -1,6 +1,6 @@
 $ node --test --test-name-pattern="round trip" tripline.test.ts
 (exit 1)
-âœ– round trip (3.9377ms)
+âœ– round trip (9.0415ms)
 â„¹ tests 1
 â„¹ suites 0
 â„¹ pass 0
@@ -8,16 +8,16 @@ $ node --test --test-name-pattern="round trip" tripline.test.ts
 â„¹ cancelled 0
 â„¹ skipped 0
 â„¹ todo 0
-â„¹ duration_ms 225.512
+â„¹ duration_ms 301.1669
 
 âœ– failing tests:
 
 test at tripline.test.ts:11:1
-âœ– round trip (3.9377ms)
-  Error: Property failed after 4 tests
-  { seed: -1116583342, path: "3:0:0:0:0", endOnFailure: true }
-  Counterexample: [{"rider":"0","start":0,"km10":0}]
-  Shrunk 4 time(s)
+âœ– round trip (9.0415ms)
+  Error: Property failed after 1 tests
+  { seed: 578113548, path: "0:0:0:0:0:0", endOnFailure: true }
+  Counterexample: [{"rider":"A","start":0,"km10":0}]
+  Shrunk 5 time(s)
   
   Hint: Enable verbose mode in order to have the list of all failing values encountered during the run
       at buildError (file:///C:/Users/aaron/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:2497:16)
@@ -29,7 +29,7 @@ test at tripline.test.ts:11:1
       at Test.run (node:internal/test_runner/test:1106:25)
       at Test.start (node:internal/test_runner/test:1003:17)
       at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
-    [cause]: Error: bad line: 0,0:00,0.0
+    [cause]: Error: bad line: A,0:00,0.0
         at decode (file:///C:/Users/aaron/Projects1/OUPI_Work/Programming_Languages/capstone/ts/_mut/B2/tripline.ts:28:17)
         at file:///C:/Users/aaron/Projects1/OUPI_Work/Programming_Languages/capstone/ts/_mut/B2/tripline.test.ts:14:22
         at Property.predicate (file:///C:/Users/aaron/Projects1/OUPI_Work/Programming_Languages/capstone/ts/node_modules/fast-check/lib/fast-check.js:1379:99)

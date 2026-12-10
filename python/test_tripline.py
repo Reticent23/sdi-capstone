@@ -32,7 +32,7 @@ BAD_LINES = [
 # trips that break a spec rule: encode must reject every one
 BAD_TRIPS = [
     Trip("", 0, 0), Trip("A" * 21, 0, 0), Trip("a b", 0, 0), Trip("Kai", -1, 0), Trip("Kai", 1440, 0),
-    Trip("Kai", 0, -1), Trip("Kai", 0, 1001), Trip("Kai", 1.5, 0),
+    Trip("Kai", 0, -1), Trip("Kai", 0, 1001), Trip("Kai", 1.5, 0), Trip(None, 0, 0), Trip(123, 0, 0),
 ]
 
 

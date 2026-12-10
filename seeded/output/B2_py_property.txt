@@ -37,4 +37,4 @@ E                   C:\Users\aaron\Projects1\OUPI_Work\Programming_Languages\cap
 tripline.py:31: ValueError
 =========================== short test summary info ===========================
 FAILED test_tripline.py::test_round_trip - ValueError: bad line: '0,0:00,0.0'
-1 failed, 24 deselected in 1.08s
+1 failed, 26 deselected in 0.89s
